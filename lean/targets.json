@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261209-215101-C6C9-SchmidtSignSmoothingConjecture199",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Schmidt's Conjecture 1.99 asserts that both $B_1$ and $B_2$ are bounded in each of the following two cases. Write $a=\\operatorname{sgn}(f(1))$.\n\n- **(C.1)–(C.2).** If $f(n)$ has constant sign on the positive integers, the predicted eventual signs of $s_1[g]$ and $s_2[g]$ are $-a$ and $a$, respectively.\n- **(C.3)–(C.4).** If $f$ takes both strictly positive and strictly negative values, the predicted eventual signs of $s_1[g]$ and $s_2[g]$ are $a$ and $-a$, respectively.\n\nFor each clause the thesis gives this sign through $\\operatorname{sgn}(f(M_i[g]))$. When $B_i$ is nonempty and bounded, $M_i[g]=\\max B_i$, and the corresponding equality at $f(M_i[g])$ is included. When $B_i$ is empty there is no positive cutoff at which to evaluate $f$, and only the eventual-sign assertion is used.",
+          "title": "Schmidt’s Conjecture 1.99 on magic sign-smoothing transformations of Dirichlet inverses",
+          "value": "The four clauses test whether convolution with the two reciprocal partition kernels can regularize the signs of a Dirichlet inverse for either input sign regime."
+        },
+        "zh": {
+          "statement": "Schmidt 的猜想 1.99 断言，在下列两种情形下，$B_1$ 和 $B_2$ 均有上界。令 $a=\\operatorname{sgn}(f(1))$。\n\n- **(C.1)–(C.2)。** 若 $f(n)$ 在所有正整数上符号恒定，则猜想 $s_1[g]$ 和 $s_2[g]$ 的最终符号分别为 $-a$ 和 $a$。\n- **(C.3)–(C.4)。** 若 $f$ 既取严格正值也取严格负值，则猜想 $s_1[g]$ 和 $s_2[g]$ 的最终符号分别为 $a$ 和 $-a$。\n\n论文每一条均以 $\\operatorname{sgn}(f(M_i[g]))$ 给出该符号。当 $B_i$ 非空且有上界时，$M_i[g]=\\max B_i$，题目保留在 $f(M_i[g])$ 处的对应等式。当 $B_i$ 为空时，没有可代入 $f$ 的正整数阈值，此时只要求最终符号断言。",
+          "title": "Schmidt 猜想 1.99：狄利克雷逆的魔术符号平滑变换",
+          "value": "这四条断言检验一对互为形式逆元的分拆卷积核，能否在两类输入情形下平滑狄利克雷逆的符号。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Maxie Dion Schmidt"
+        ],
+        "locator": "Appendix A.1, Definitions 1.96–1.98 and Conjecture 1.99 (C.1)–(C.4), printed pp. 90–91 (PDF pp. 107–108). Dirichlet inversion is defined in §2.3.3, Definition 2.29, printed p. 33 (PDF p. 50).",
+        "path": "README.md",
+        "prior_credit": "Schmidt posed all four clauses in his 2022 dissertation. TrureTuring subsequently gave a written refutation and formalized two normalized, nonconstant, completely multiplicative integer-valued inputs, one positive and one of mixed sign. For each input, both transforms of its Dirichlet inverse take strictly positive and strictly negative values beyond every cutoff. The resulting unbounded failed-cutoff sets refute all four clauses.",
+        "revision": "a70bc01bc20459cf31b15403864f392578c1ff3f",
+        "sha256": "5dc31b099c8583c501809498928eb6bcc16498bb97a4afa9ac388f46cc21d554"
+      },
+      "state": "preparing",
+      "target_digest": "d8d294f748000a25f503687c0eb83e75b5eb7cb73a7220f1f42bcb856294baf1"
+    }
+  }
 }
