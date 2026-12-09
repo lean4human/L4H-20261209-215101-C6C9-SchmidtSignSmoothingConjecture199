@@ -24,6 +24,30 @@
           "value": "这四条断言检验一对互为形式逆元的分拆卷积核，能否在两类输入情形下平滑狄利克雷逆的符号。"
         }
       },
+      "review": {
+        "boundary_cases": "At n = 0 both transform sums are empty. At a bounded nonempty set of failed cutoffs its supremum is a positive greatest member. Apply the printed equality there. For the empty set, the frozen convention keeps the eventual-sign requirement and there is no greatest positive cutoff.",
+        "correspondence": {
+          "conclusion": "Both failed-cutoff sets are bounded within each regime. The signs for (C.1) through (C.4) are minus, plus, plus and minus times sign(f(1)). Each printed f(M) equality applies at a greatest failed cutoff.",
+          "correspondence": "The positive-index cutoff sets of Definition 1.98 become badCutoffs. Clause combines boundedness, existence of a positive tail cutoff with the specified sign, and equality for f at a greatest failed cutoff. The four source clauses project from the two regime conjunctions.",
+          "definitions": "The theorem uses the coefficients of the two reciprocal Euler products over integers, the two truncated convolution sums with exterior parity on s2, and the positive cutoffs where tail sign constancy fails.",
+          "hypotheses": "The operative hypothesis quantifies over nonconstant Dirichlet-invertible f, with the unique inverse g encoded by both convolution equations. The separately stated regimes require constant sign or the occurrence of both strict signs.",
+          "reviewer": "site-review-xVKQSR_fgcjArokwm78JspUbL-bg1Bh0n-5-OOpJZ4I",
+          "scope": "The real-valued domain makes the source's ordered signs meaningful. The heading mentions multiplicative Dirichlet inverses and the operative hypothesis sentence lists nonconstancy and invertibility. The imported counterexamples also satisfy complete multiplicativity. The two subsequent Appendix A.1 statements concern different kernels.",
+          "source_statement": "Schmidt's arXiv:2209.12287v1, Appendix A.1, Conjecture 1.99 (C.1)–(C.4), printed pages 90–91, with Definitions 1.96–1.98 and §2.3.3 Definition 2.29."
+        },
+        "dependencies": "The positive-index Dirichlet convolution and its identity are Definition 2.29. The coefficientwise topology interprets the Euler products and reciprocal geometric series in Lean. Coefficients stabilize for each fixed degree. The target is stated using Mathlib alone.",
+        "domains": "Use positive integers for f and g through ArithmeticFunction ℝ and natural indices n including zero for the two kernels and transforms. Coefficients lie in ℤ and the transforms cast them into ℝ. Signs lie in ℤ with possible values minus one, zero and one.",
+        "evidence": {
+          "audit_sha256": "ab79e1efaeff5e0c9ac0871c52cdffc865a29c597c0b7c04367cf37e061f97cf",
+          "owner_pull_request": 1,
+          "proposal_sha256": "801701600114f86f7177b749b273f43ec457a2b0130150a6815eb08f612f7f69"
+        },
+        "nonvacuity": "Both hypotheses are realized by the fixed integer-valued, completely multiplicative witnesses after casting to real values. The positive witness and the mixed-sign witness yield strict signs arbitrarily late for each transform.",
+        "preparer": "site-publication-a70bc01bc20459cf31b15403864f392578c1ff3f",
+        "reviewer": "site-review-xVKQSR_fgcjArokwm78JspUbL-bg1Bh0n-5-OOpJZ4I",
+        "source_sha256": "5dc31b099c8583c501809498928eb6bcc16498bb97a4afa9ac388f46cc21d554",
+        "target_digest": "d8d294f748000a25f503687c0eb83e75b5eb7cb73a7220f1f42bcb856294baf1"
+      },
       "source": {
         "authors": [
           "Maxie Dion Schmidt"
@@ -34,7 +58,7 @@
         "revision": "a70bc01bc20459cf31b15403864f392578c1ff3f",
         "sha256": "5dc31b099c8583c501809498928eb6bcc16498bb97a4afa9ac388f46cc21d554"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d8d294f748000a25f503687c0eb83e75b5eb7cb73a7220f1f42bcb856294baf1"
     }
   }
