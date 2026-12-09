@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For bounded nonempty B_1, the printed f(M_1) equation requires the opposite sign from the constant sign of f. The formal target preserves this literal equation. An empty B_1 leaves the eventual-sign obligation.",
+      "clause": "C.1",
+      "conclusion": "The failed cutoffs for s1[g] are bounded and its eventual sign is the opposite of sign(f(1)). If the failed set has greatest member M, sign(f(M)) has the same specified value.",
+      "definitions": "Transform s1 uses kernel p1 from Definition 1.96 and the sum over 1 through n in Definition 1.97. B_1 records all positive cutoffs where its tail sign varies as in Definition 1.98.",
+      "dependencies": "Definition 2.29 gives the convolution identity. Lean uses coeff n of the product of 1 + X^(i+1). The clause belongs to the indicated conjunction in wishpool_target_prop.",
+      "hypotheses": "Nonconstant f and the two Dirichlet inverse equations formalize the opening sentence. ConstantSign requires each positive-index value to have the sign of f(1). Invertibility makes that sign strict.",
+      "nonvacuity": "The fixed counterexample has a nonconstant, normalized and strictly positive f. Its inverse has both strict transform signs beyond every cutoff.",
+      "quantifiers": "The claim quantifies over every pair of real arithmetic functions f and g meeting the inverse and constant-sign hypotheses. Its sign conclusion has an existential positive cutoff N followed by every n at or above N and covers each greatest member of B_1.",
+      "scope_and_credit": "Maxie Dion Schmidt posed C.1 in Appendix A.1 at PDF page 107. TrureTuring supplied the later cofinal strict-sign counterexample. The operative 2022 hypothesis and the real sign convention set the scope of the formal statement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Take the sign of zero to be zero. An empty B_2 leaves the eventual-sign claim. A bounded nonempty B_2 has a greatest positive member, where the printed equation applies.",
+      "clause": "C.2",
+      "conclusion": "The failed cutoffs for s2[g] are bounded and its eventual sign is sign(f(1)). If the failed set has greatest member M, sign(f(M)) has the same specified value.",
+      "definitions": "Transform s2 uses kernel p2 from Definition 1.96 and the sum over 1 through n in Definition 1.97. B_2 records all positive cutoffs where its tail sign varies as in Definition 1.98.",
+      "dependencies": "Definition 2.29 gives the convolution identity. Lean uses coeff n of the reciprocal factors given by geometric series, with exterior parity on the complete convolution. The clause belongs to the indicated conjunction in wishpool_target_prop.",
+      "hypotheses": "Nonconstant f and the two Dirichlet inverse equations formalize the opening sentence. ConstantSign requires each positive-index value to have the sign of f(1). Invertibility makes that sign strict.",
+      "nonvacuity": "The fixed counterexample has a nonconstant, normalized and strictly positive f. Its inverse has both strict transform signs beyond every cutoff.",
+      "quantifiers": "The claim quantifies over every pair of real arithmetic functions f and g meeting the inverse and constant-sign hypotheses. Its sign conclusion has an existential positive cutoff N followed by every n at or above N and covers each greatest member of B_2.",
+      "scope_and_credit": "Maxie Dion Schmidt posed C.2 in Appendix A.1 at PDF page 107. TrureTuring supplied the later cofinal strict-sign counterexample. The operative 2022 hypothesis and the real sign convention set the scope of the formal statement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Take the sign of zero to be zero. An empty B_1 leaves the eventual-sign claim. A bounded nonempty B_1 has a greatest positive member, where the printed equation applies.",
+      "clause": "C.3",
+      "conclusion": "The failed cutoffs for s1[g] are bounded and its eventual sign is sign(f(1)). If the failed set has greatest member M, sign(f(M)) has the same specified value.",
+      "definitions": "Transform s1 uses kernel p1 from Definition 1.96 and the sum over 1 through n in Definition 1.97. B_1 records all positive cutoffs where its tail sign varies as in Definition 1.98.",
+      "dependencies": "Definition 2.29 gives the convolution identity. Lean uses coeff n of the product of 1 + X^(i+1). The clause belongs to the indicated conjunction in wishpool_target_prop.",
+      "hypotheses": "Nonconstant f and the two Dirichlet inverse equations formalize the opening sentence. MixedSign requires one strict positive value and one strict negative value at positive indices. Other values may vanish.",
+      "nonvacuity": "The fixed counterexample has f(1)=1 and f(2)=-1, is nonconstant and invertible and has both strict transform signs beyond every cutoff.",
+      "quantifiers": "The claim quantifies over every pair of real arithmetic functions f and g meeting the inverse and mixed-sign hypotheses. Its sign conclusion has an existential positive cutoff N followed by every n at or above N and covers each greatest member of B_1.",
+      "scope_and_credit": "Maxie Dion Schmidt posed C.3 in Appendix A.1 at PDF page 107. TrureTuring supplied the later cofinal strict-sign counterexample. The operative 2022 hypothesis and the real sign convention set the scope of the formal statement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Take the sign of zero to be zero. An empty B_2 leaves the eventual-sign claim. A bounded nonempty B_2 has a greatest positive member, where the printed equation applies.",
+      "clause": "C.4",
+      "conclusion": "The failed cutoffs for s2[g] are bounded and its eventual sign is the opposite of sign(f(1)). If the failed set has greatest member M, sign(f(M)) has the same specified value.",
+      "definitions": "Transform s2 uses kernel p2 from Definition 1.96 and the sum over 1 through n in Definition 1.97. B_2 records all positive cutoffs where its tail sign varies as in Definition 1.98.",
+      "dependencies": "Definition 2.29 gives the convolution identity. Lean uses coeff n of the reciprocal factors given by geometric series, with exterior parity on the complete convolution. The clause belongs to the indicated conjunction in wishpool_target_prop.",
+      "hypotheses": "Nonconstant f and the two Dirichlet inverse equations formalize the opening sentence. MixedSign requires one strict positive value and one strict negative value at positive indices. Other values may vanish.",
+      "nonvacuity": "The fixed counterexample has f(1)=1 and f(2)=-1, is nonconstant and invertible and has both strict transform signs beyond every cutoff.",
+      "quantifiers": "The claim quantifies over every pair of real arithmetic functions f and g meeting the inverse and mixed-sign hypotheses. Its sign conclusion has an existential positive cutoff N followed by every n at or above N and covers each greatest member of B_2.",
+      "scope_and_credit": "Maxie Dion Schmidt posed C.4 in Appendix A.1 at PDF page 108. TrureTuring supplied the later cofinal strict-sign counterexample. The operative 2022 hypothesis and the real sign convention set the scope of the formal statement.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "801701600114f86f7177b749b273f43ec457a2b0130150a6815eb08f612f7f69",
+  "repository": "lean4human/L4H-20261209-215101-C6C9-SchmidtSignSmoothingConjecture199",
+  "reviewer_operation": "site-review-xVKQSR_fgcjArokwm78JspUbL-bg1Bh0n-5-OOpJZ4I",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The 2022 thesis gives exactly two constant-sign claims and two mixed-sign claims in Conjecture 1.99. The frozen manuscript and Target.lean account for each separately with the prescribed sign, positive failed-cutoff bound and the f(M) equality when defined. Definitions 1.96–1.98 give both kernels, both transforms and their cutoffs, and Definition 2.29 gives the Dirichlet inverse. The displayed sign equations are retained, including the literal tension in (C.1) for a nonempty bounded failed-cutoff set. The manuscript states its convention for an empty set and uses real values for ordered signs. The later question about other reciprocal kernels and the alternating-sign observation lie outside the four enumerated claims.",
+  "source_digest": "5dc31b099c8583c501809498928eb6bcc16498bb97a4afa9ac388f46cc21d554",
+  "target_id": "proposition"
+}
